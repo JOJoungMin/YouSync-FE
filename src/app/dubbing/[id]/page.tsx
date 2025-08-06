@@ -1,8 +1,9 @@
 // 서버 컴포넌트 (기본 틀)
-// import DubbingContainer from "@/components/dubbing/DubbingContainer";
+//이해완료
+
 import { getServerPitchData } from "@/app/api/hello/getServerpitchData";
 import { getTokenDetail } from "@/app/api/hello/getTokenDetail";
-import DubbingContainer from "@/components/dubbing/DubbingContainer";
+import DubbingContainer from "@/features/dubbing-core/ui/DubbingContainer";
 // 서버에서 데이터 fetch하는 함수들
 export default async function Page({ params, searchParams }: any) {
     const { id } = params;

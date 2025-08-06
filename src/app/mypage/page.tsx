@@ -1,7 +1,5 @@
-"use client";
-
-import MypageContainer from '@/components/mypage/MypageContainer';
+import MypageDashboard from '@/widgets/mypage-dashboard/ui/MypageDashboard';
 
 export default function MyPage() {
-  return <MypageContainer />;
-} 
+  return <MypageDashboard />;
+}

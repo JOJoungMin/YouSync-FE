@@ -1,10 +1,12 @@
 //이해완료
 import { useQuery } from "@tanstack/react-query";
 import axios from "axios";
-import { extractYoutubeVideoId } from "@/utils/extractYoutubeVideoId";
-import type { TokenDetailResponse, PitchItem, ServerPitch, ScriptItem } from "@/types/pitch";
-import type { VideoType } from "@/types/video";
-import type { Caption, CaptionState } from "@/types/caption";
+import { extractYoutubeVideoId } from "@/shared/lib/extractYoutubeVideoId";
+import type { TokenDetailResponse } from "@/entities/pitch/model/types";
+
+
+// import type { VideoType } from "@/entities/movie/model/types";
+// import type { Caption, CaptionState } from "@/types/caption";
 
 const fetchVideos = async () => {
   const res = await axios.get<Omit<TokenDetailResponse, "youtubeId">[]>(

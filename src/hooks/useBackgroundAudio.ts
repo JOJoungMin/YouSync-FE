@@ -4,7 +4,7 @@ import {
   BackgroundAudioConfig, 
   ScriptBackgroundAudio,
   extractScriptsBackgroundAudio 
-} from '@/utils/backgroundAudio';
+} from '@/features/dubbing-core/lib/backgroundAudio';
 
 interface UseBackgroundAudioProps {
   scripts?: any[];

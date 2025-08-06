@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { backendApi } from '@/services/api';
-import { MyPageOverview } from '@/types/MypageType';
+import { MyPageOverview } from '@/entities/mypage-type/model/types';
 
 interface UseMyPageOverviewResult {
   data: MyPageOverview | null;

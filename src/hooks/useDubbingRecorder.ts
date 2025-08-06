@@ -1,3 +1,4 @@
+//이해완료
 import { useState, useRef, useEffect } from 'react';
 import { useVoiceRecorder } from './useVoiceRecorder';
 import { useAudioStore } from '@/store/useAudioStore';
@@ -19,7 +20,7 @@ interface AxiosErrorInterface {
 function isAxiosError(error: unknown): error is AxiosErrorInterface {
   return (error as any)?.isAxiosError === true;
 }
-import { ScriptItem } from '@/types/pitch';
+import { ScriptItem } from '@/entities/pitch/model/types';
 
 interface UseDubbingRecorderProps {
   captions?: { start_time: number; end_time: number }[];
@@ -95,7 +96,7 @@ export function useDubbingRecorder({
       console.log(`[🔄 변환 중] 문장 ${idx + 1}번 오디오 변환 시작`);
       const arrayBuffer = await blob.arrayBuffer();
       const audioBuffer = await audioCtx.decodeAudioData(arrayBuffer);
-      const { encodeWav } = await import('@/utils/encodeWav');
+      const { encodeWav } = await import('@/shared/lib/encodeWav');
       const wavBlob = encodeWav(audioBuffer);
       console.log(`[✅ 변환 완료] 문장 ${idx + 1}번 WAV 변환 완료, 크기: ${wavBlob.size} bytes`);
 

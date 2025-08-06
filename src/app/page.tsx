@@ -1,6 +1,7 @@
+//이해완
 'use client';
 
-import MainStartButton from "@/components/lending/MainStartButton";
+import MainStartButton from "@/widgets/lending/ui/MainStartButton";
 import { useRouter } from "next/navigation";
 import React from "react";
 

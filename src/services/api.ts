@@ -1,6 +1,6 @@
 import axios from 'axios';
-import { API_ENDPOINTS } from '@/lib/constants';
-import { PaginationParams, Token, TokenDetail, UserAudiosResponse, ViewIncrementResponse } from '@/types/api';
+import { API_ENDPOINTS } from '@/shared/lib/constants';
+import { PaginationParams, Token, TokenDetail, UserAudiosResponse, ViewIncrementResponse } from '@/shared/lib/api';
 
 // 타입 정의 (순환 참조 방지를 위해 여기서 직접 정의)
 interface RefreshTokenResponse {

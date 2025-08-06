@@ -1,6 +1,8 @@
 // 서버 컴포넌트 (기본 틀)
-import DubbingContainer from "@/components/dubbing/DubbingContainer";
-import type { TokenDetailResponse, ServerPitch } from "@/types/pitch";
+import DubbingContainer from "@/features/dubbing-core/ui/DubbingContainer";
+
+import type { TokenDetailResponse } from "@/entities/pitch/model/types";
+import type { ServerPitch } from "@/entities/pitch/model/types";
 import { getServerPitchData } from "@/app/api/hello/getServerpitchData";
 import { getDuetTokenDetail } from "@/app/api/hello/getDuetTokenDetail";
 // 통합된 DubbingContainer 사용

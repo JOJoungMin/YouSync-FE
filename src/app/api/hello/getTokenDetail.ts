@@ -1,5 +1,6 @@
+//이해완료
 import axios from "axios";
-import type { TokenDetailResponse } from "@/types/pitch";
+import type { TokenDetailResponse } from "@/entities/pitch/model/types";
 
 export async function getTokenDetail(tokenId: string) {
   const numericId = Number(tokenId);

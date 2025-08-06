@@ -1,4 +1,4 @@
-import UploadRequestContainer from "@/components/uploadrequest/UploadRequestContainer";
+import UploadRequestContainer from "@/features/request-video/ui/UploadRequestContainer";
 const UploadRequestPage = () => {
 
   return (

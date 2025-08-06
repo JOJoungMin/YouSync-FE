@@ -2,8 +2,8 @@
 import React, { useCallback, useEffect, useState } from 'react'
 import { useParams } from 'next/navigation';
 import axios from 'axios';
-import { ActorMovie } from '@/types/actor';
-import { ActorContainer } from '@/components/actor/ActorContainer';
+import { ActorMovie } from '@/entities/actor/model/types';
+import { ActorContainer } from '@/widgets/actor-page/ui/ActorPage';
 
 export default function ActorPage() {
     const params = useParams<{id: string}>();

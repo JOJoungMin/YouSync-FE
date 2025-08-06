@@ -1,3 +1,4 @@
+//이해완료
 import { useState, useCallback, useRef } from 'react';
 
 /**

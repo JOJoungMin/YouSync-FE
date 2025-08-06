@@ -1,8 +1,8 @@
 // app/urlsearch/page.tsx
 import { backendApi } from '@/services/api';
-import UrlSearchContainer from '@/components/urlsearch/UrlSearchContainer';
-import type { TokenDetailResponse } from '@/types/pitch';
-import { extractYoutubeVideoId } from '@/utils/extractYoutubeVideoId';
+import UrlSearchContainer from '@/widgets/url-search/ui/UrlSearchContainer';
+import type { TokenDetailResponse } from '@/entities/pitch/model/types';
+import { extractYoutubeVideoId } from '@/shared/lib/extractYoutubeVideoId';
 
 interface UrlSearchPageProps {
   searchParams: { [key: string]: string | string[] | undefined };

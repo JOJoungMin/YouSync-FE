@@ -1,6 +1,6 @@
 
 import axios from "axios";
-import type { ServerPitch } from "@/types/pitch";
+import type { ServerPitch } from "@/entities/pitch/model/types";
 
 export async function getServerPitchData(tokenId: string): Promise<ServerPitch[]> {
   const numericId = Number(tokenId);

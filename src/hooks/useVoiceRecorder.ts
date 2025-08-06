@@ -1,3 +1,4 @@
+//이해완료
 import { useRef, useState } from 'react';
 import { useAudioStore } from '@/store/useAudioStore';
 
@@ -152,7 +153,7 @@ export function useVoiceRecorder() {
   // AudioBuffer를 Blob으로 변환하는 함수
   const audioBufferToBlob = async (audioBuffer: AudioBuffer): Promise<Blob> => {
     // 간단한 WAV 인코딩 (기존 encodeWav 함수 활용)
-    const { encodeWav } = await import('@/utils/encodeWav');
+    const { encodeWav } = await import('@/shared/lib/encodeWav');
     return encodeWav(audioBuffer);
   };
 

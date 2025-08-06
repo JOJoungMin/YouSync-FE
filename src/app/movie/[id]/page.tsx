@@ -1,9 +1,9 @@
 'use client'
 import React, { useState, useEffect } from 'react';
 import { useParams } from 'next/navigation';
-import { extractYoutubeVideoId } from '@/utils/extractYoutubeVideoId';
-import AnalysisVideo from '@/components/movies/AnalysisVideo';
-import PreviewVideo from '@/components/movies/PreviewVideo';
+import { extractYoutubeVideoId } from '@/shared/lib/extractYoutubeVideoId';
+import AnalysisVideo from '@/widgets/analysis-video/ui/AnalysisVideo';
+import PreviewVideo from '@/widgets/preview-video/ui/PreviewVideo';
 import { getDuetTokenDetail } from '@/app/api/hello/getDuetTokenDetail';
 import { getTokenDetail } from '@/app/api/hello/getTokenDetail';
 export default function MovieAnalysisPage() {

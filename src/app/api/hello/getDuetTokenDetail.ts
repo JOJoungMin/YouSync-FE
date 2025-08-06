@@ -1,6 +1,6 @@
 
 import axios from "axios";
-import type { TokenDetailResponse } from "@/types/pitch";
+import type { TokenDetailResponse } from "@/entities/pitch/model/types";
 
 export async function getDuetTokenDetail(tokenId1: string, tokenId2: string, selected: string) {
   const numericId1 = Number(tokenId1);
